@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+test_work/
+test_out/
+*.heic
+*.HEIC
