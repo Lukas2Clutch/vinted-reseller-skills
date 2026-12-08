@@ -42,14 +42,14 @@ CHECK
 **Claude Code** – copy the skill folder into your skills folder:
 
 ```bash
-git clone https://github.com/<owner>/vinted-reseller-skills
+git clone https://github.com/Lukas2Clutch/vinted-reseller-skills
 cp -r vinted-reseller-skills/skills/vinted-listing ~/.claude/skills/
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/<owner>/vinted-reseller-skills
+git clone https://github.com/Lukas2Clutch/vinted-reseller-skills
 Copy-Item -Recurse vinted-reseller-skills\skills\vinted-listing $HOME\.claude\skills\
 ```
 
